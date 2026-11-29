@@ -571,7 +571,7 @@
       "clubWikidataQid": "Q5794",
       "players": [],
       "rosterSource": "https://en.wikipedia.org/wiki/Everton_F.C.",
-      "checkedAt": "2026-11-22T04:24:51.764498+00:00"
+      "checkedAt": "2026-11-29T04:30:04.541367+00:00"
     },
     "england-premier-league:9": {
       "clubName": "Fulham",
@@ -5426,7 +5426,7 @@
       "clubWikidataQid": "Q223450",
       "players": [],
       "rosterSource": "https://en.wikipedia.org/wiki/Vit%C3%B3ria_S.C.",
-      "checkedAt": "2026-11-22T04:26:25.676349+00:00"
+      "checkedAt": "2026-11-29T04:31:29.185158+00:00"
     },
     "portugal-liga-portugal:13": {
       "clubName": "Moreirense",
@@ -7627,6 +7627,6 @@
       "checkedAt": "2026-11-23T05:32:50.091483+00:00"
     }
   },
-  "lastUpdated": "2026-11-22T04:26:44.507370+00:00",
-  "rosterAuditAt": "2026-11-23T05:32:50.091483+00:00"
+  "lastUpdated": "2026-11-29T04:31:45.749649+00:00",
+  "rosterAuditAt": "2026-11-29T04:31:45.749483+00:00"
 }
