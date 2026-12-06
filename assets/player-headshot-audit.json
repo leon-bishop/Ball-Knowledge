@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "totalClubs": 2,
+  "totalClubs": 3,
   "clubsWithThree": 133,
   "clubsWithFour": 34,
   "totalCurrentHeadshots": 293,
@@ -85,7 +85,7 @@
     },
     "england-premier-league:8": {
       "clubName": "Everton",
-      "checkedAt": "2026-11-29T04:30:04.541367+00:00",
+      "checkedAt": "2026-12-06T04:30:53.658417+00:00",
       "rosterNames": 41,
       "photoCandidates": 12,
       "sources": [
@@ -174,9 +174,9 @@
     },
     "england-premier-league:16": {
       "clubName": "Nottm Forest",
-      "checkedAt": "2026-11-17T13:34:44.200244+00:00",
+      "checkedAt": "2026-12-06T04:31:56.526105+00:00",
       "rosterNames": 24,
-      "photoCandidates": 12,
+      "photoCandidates": 13,
       "sources": [
         "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C."
       ],
@@ -1214,7 +1214,7 @@
     },
     "portugal-liga-portugal:12": {
       "clubName": "Vitória Guimarães",
-      "checkedAt": "2026-11-29T04:31:29.185158+00:00",
+      "checkedAt": "2026-12-06T04:32:45.159800+00:00",
       "rosterNames": 28,
       "photoCandidates": 1,
       "sources": [
@@ -1743,5 +1743,5 @@
       "status": "insufficient_licensed_face_crops"
     }
   },
-  "lastUpdated": "2026-11-29T04:31:45.749649+00:00"
+  "lastUpdated": "2026-12-06T04:32:56.722537+00:00"
 }
