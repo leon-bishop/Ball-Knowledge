@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-11-30T05:28:25.735086+00:00",
+  "checkedAt": "2026-12-06T04:35:03.471855+00:00",
   "rule": "Official current squad/loan evidence or matching active Wikidata club; Wikipedia-only records are not independently corroborated; cross-club duplicates excluded",
   "totalClubs": 150,
   "totalPlayers": 293,
@@ -8,15 +8,15 @@
   "wikipediaPagesUnavailable": 0,
   "uniquePlayers": 293,
   "verifiedClubsWithThree": 17,
-  "verifiedPlayers": 162,
-  "independentlyCorroboratedPlayers": 162,
+  "verifiedPlayers": 163,
+  "independentlyCorroboratedPlayers": 163,
   "wikipediaOnlyPlayers": 128,
   "statuses": {
     "wikipedia_squad_no_p54": 57,
-    "wikidata_current_club": 145,
+    "wikidata_current_club": 146,
     "wikipedia_squad_stale_p54": 71,
-    "recent_conflicting_club": 3,
-    "official_club_squad": 17
+    "official_club_squad": 17,
+    "recent_conflicting_club": 2
   },
   "conflictingPlayers": [],
   "unconfirmed": [
@@ -234,18 +234,6 @@
       "p54ActiveClubStart": "2022-01-01",
       "verification": "wikipedia_squad_stale_p54",
       "evidenceUrl": "https://en.wikipedia.org/wiki/Newcastle_United_F.C.",
-      "duplicateInClubs": []
-    },
-    {
-      "clubId": "england-premier-league:16",
-      "playerName": "Ousmane Diomande",
-      "wikidataQid": "Q116753805",
-      "clubWikidataQid": "Q19490",
-      "p54CurrentClub": "Q41420",
-      "p54Reason": "latest_active_p54",
-      "p54ActiveClubStart": "2026-08-01",
-      "verification": "recent_conflicting_club",
-      "evidenceUrl": "https://www.wikidata.org/wiki/Q116753805",
       "duplicateInClubs": []
     },
     {
@@ -1701,8 +1689,10 @@
     },
     "england-premier-league:16": {
       "total": 1,
-      "verified": 0,
-      "verifiedNames": []
+      "verified": 1,
+      "verifiedNames": [
+        "Ousmane Diomande"
+      ]
     },
     "england-premier-league:17": {
       "total": 1,
