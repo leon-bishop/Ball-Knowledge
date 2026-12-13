@@ -85,9 +85,9 @@
     },
     "england-premier-league:8": {
       "clubName": "Everton",
-      "checkedAt": "2026-12-06T04:30:53.658417+00:00",
+      "checkedAt": "2026-12-13T05:36:52.837860+00:00",
       "rosterNames": 41,
-      "photoCandidates": 12,
+      "photoCandidates": 10,
       "sources": [
         "https://en.wikipedia.org/wiki/Everton_F.C.",
         "https://en.wikipedia.org/wiki/2026%E2%80%9327_Everton_F.C._season"
@@ -1214,9 +1214,9 @@
     },
     "portugal-liga-portugal:12": {
       "clubName": "Vitória Guimarães",
-      "checkedAt": "2026-12-06T04:32:45.159800+00:00",
+      "checkedAt": "2026-12-13T05:37:53.281601+00:00",
       "rosterNames": 28,
-      "photoCandidates": 1,
+      "photoCandidates": 0,
       "sources": [
         "https://en.wikipedia.org/wiki/Vit%C3%B3ria_S.C."
       ],
@@ -1743,5 +1743,5 @@
       "status": "insufficient_licensed_face_crops"
     }
   },
-  "lastUpdated": "2026-12-06T04:32:56.722537+00:00"
+  "lastUpdated": "2026-12-13T05:38:03.095785+00:00"
 }

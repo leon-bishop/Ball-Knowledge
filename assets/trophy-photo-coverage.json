@@ -1,11 +1,26 @@
 {
-  "checkedAt": "2026-12-06T04:35:51.435Z",
-  "catalogUpdatedAt": "2026-12-06T04:32:56.722537+00:00",
+  "checkedAt": "2026-12-13T05:38:03.463Z",
+  "catalogUpdatedAt": "2026-12-13T05:38:03.095785+00:00",
   "totalClubs": 150,
   "trophyClubs": 69,
-  "covered": 69,
-  "missingCount": 0,
-  "missing": [],
+  "covered": 67,
+  "missingCount": 2,
+  "missing": [
+    {
+      "id": "england-premier-league:8",
+      "club": "Everton",
+      "league": "england-premier-league",
+      "catalogued": 0,
+      "approvedCrops": 0
+    },
+    {
+      "id": "portugal-liga-portugal:12",
+      "club": "Vitória Guimarães",
+      "league": "portugal-liga-portugal",
+      "catalogued": 0,
+      "approvedCrops": 0
+    }
+  ],
   "verified": [
     {
       "id": "england-premier-league:1",
@@ -40,16 +55,6 @@
       "league": "england-premier-league",
       "players": [
         "Yéremy Pino"
-      ]
-    },
-    {
-      "id": "england-premier-league:8",
-      "club": "Everton",
-      "league": "england-premier-league",
-      "players": [
-        "Ainsley Maitland-Niles",
-        "Kiernan Dewsbury-Hall",
-        "Jake O'Brien"
       ]
     },
     {
@@ -141,9 +146,7 @@
       "club": "AS Monaco",
       "league": "france-ligue-1",
       "players": [
-        "Vanderson",
-        "Philipp Köhn",
-        "Lukáš Hrádecký"
+        "Han-Noah Massengo"
       ]
     },
     {
@@ -444,14 +447,6 @@
       ]
     },
     {
-      "id": "portugal-liga-portugal:12",
-      "club": "Vitória Guimarães",
-      "league": "portugal-liga-portugal",
-      "players": [
-        "Toni Borevković"
-      ]
-    },
-    {
       "id": "portugal-liga-portugal:13",
       "club": "Moreirense",
       "league": "portugal-liga-portugal",
@@ -566,8 +561,7 @@
       "club": "Göztepe",
       "league": "turkey-super-lig",
       "players": [
-        "Luka Gugeshashvili",
-        "Novatus Miroshi"
+        "Eren Bilen"
       ]
     },
     {
@@ -584,8 +578,7 @@
       "club": "Kocaelispor",
       "league": "turkey-super-lig",
       "players": [
-        "Florian Ayé",
-        "Metehan Altunbaş"
+        "Ahmet Hasan Göcen"
       ]
     },
     {
