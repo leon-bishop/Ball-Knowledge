@@ -1,21 +1,20 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-07T05:30:44.320786+00:00",
+  "checkedAt": "2026-12-13T05:40:15.890308+00:00",
   "rule": "Official current squad/loan evidence or matching active Wikidata club; Wikipedia-only records are not independently corroborated; cross-club duplicates excluded",
   "totalClubs": 150,
   "totalPlayers": 293,
   "wikipediaPagesRechecked": 129,
   "wikipediaPagesUnavailable": 0,
   "uniquePlayers": 293,
-  "verifiedClubsWithThree": 17,
-  "verifiedPlayers": 163,
-  "independentlyCorroboratedPlayers": 163,
-  "wikipediaOnlyPlayers": 128,
+  "verifiedClubsWithThree": 16,
+  "verifiedPlayers": 149,
+  "independentlyCorroboratedPlayers": 149,
+  "wikipediaOnlyPlayers": 142,
   "statuses": {
-    "wikipedia_squad_no_p54": 57,
-    "wikidata_current_club": 146,
-    "wikipedia_squad_stale_p54": 71,
-    "official_club_squad": 17,
+    "wikipedia_squad_no_p54": 61,
+    "wikidata_current_club": 149,
+    "wikipedia_squad_stale_p54": 81,
     "recent_conflicting_club": 2
   },
   "conflictingPlayers": [],
@@ -453,6 +452,18 @@
       "duplicateInClubs": []
     },
     {
+      "clubId": "france-ligue-1:16",
+      "playerName": "Niko Sigur",
+      "wikidataQid": "Q117830854",
+      "clubWikidataQid": "Q19518",
+      "p54CurrentClub": "Q208635",
+      "p54Reason": "single_active_p54",
+      "p54ActiveClubStart": "2024-11-09",
+      "verification": "wikipedia_squad_stale_p54",
+      "evidenceUrl": "https://en.wikipedia.org/wiki/Toulouse_FC",
+      "duplicateInClubs": []
+    },
+    {
       "clubId": "france-ligue-1:18",
       "playerName": "Michel Junior Diaz",
       "wikidataQid": "Q129259885",
@@ -618,6 +629,18 @@
       "p54ActiveClubStart": "2024-01-01",
       "verification": "wikipedia_squad_stale_p54",
       "evidenceUrl": "https://en.wikipedia.org/wiki/Borussia_Dortmund",
+      "duplicateInClubs": []
+    },
+    {
+      "clubId": "germany-bundesliga:5",
+      "playerName": "Isac Lidberg",
+      "wikidataQid": "Q21860037",
+      "clubWikidataQid": "Q101959",
+      "p54CurrentClub": "Q5380023",
+      "p54Reason": "latest_active_p54",
+      "p54ActiveClubStart": "2016-01-01",
+      "verification": "wikipedia_squad_stale_p54",
+      "evidenceUrl": "https://en.wikipedia.org/wiki/Borussia_M%C3%B6nchengladbach",
       "duplicateInClubs": []
     },
     {
@@ -849,6 +872,18 @@
       "duplicateInClubs": []
     },
     {
+      "clubId": "germany-bundesliga:16",
+      "playerName": "Hasan Kuruçay",
+      "wikidataQid": "Q47003664",
+      "clubWikidataQid": "Q32494",
+      "p54CurrentClub": null,
+      "p54Reason": "no_active_p54",
+      "p54ActiveClubStart": null,
+      "verification": "wikipedia_squad_no_p54",
+      "evidenceUrl": "https://en.wikipedia.org/wiki/FC_Schalke_04",
+      "duplicateInClubs": []
+    },
+    {
       "clubId": "germany-bundesliga:18",
       "playerName": "Moussa N'Diaye",
       "wikidataQid": "Q64433049",
@@ -969,6 +1004,18 @@
       "duplicateInClubs": []
     },
     {
+      "clubId": "italy-serie-a:11",
+      "playerName": "Nuno Tavares",
+      "wikidataQid": "Q60676459",
+      "clubWikidataQid": "Q2609",
+      "p54CurrentClub": "Q9617",
+      "p54Reason": "single_active_p54",
+      "p54ActiveClubStart": "2021-07-10",
+      "verification": "wikipedia_squad_stale_p54",
+      "evidenceUrl": "https://en.wikipedia.org/wiki/SS_Lazio",
+      "duplicateInClubs": []
+    },
+    {
       "clubId": "italy-serie-a:12",
       "playerName": "Willem Geubbels",
       "wikidataQid": "Q40848615",
@@ -1002,6 +1049,30 @@
       "p54ActiveClubStart": "None",
       "verification": "wikipedia_squad_stale_p54",
       "evidenceUrl": "https://en.wikipedia.org/wiki/AC_Monza",
+      "duplicateInClubs": []
+    },
+    {
+      "clubId": "italy-serie-a:14",
+      "playerName": "Alex Meret",
+      "wikidataQid": "Q21622039",
+      "clubWikidataQid": "Q2641",
+      "p54CurrentClub": "Q676899",
+      "p54Reason": "latest_active_p54",
+      "p54ActiveClubStart": "2019-01-01",
+      "verification": "wikipedia_squad_stale_p54",
+      "evidenceUrl": "https://en.wikipedia.org/wiki/SSC_Napoli",
+      "duplicateInClubs": []
+    },
+    {
+      "clubId": "italy-serie-a:15",
+      "playerName": "Benjamin Cremaschi",
+      "wikidataQid": "Q116980096",
+      "clubWikidataQid": "Q2693",
+      "p54CurrentClub": null,
+      "p54Reason": "no_active_p54",
+      "p54ActiveClubStart": null,
+      "verification": "wikipedia_squad_no_p54",
+      "evidenceUrl": "https://en.wikipedia.org/wiki/Parma_Calcio_1913",
       "duplicateInClubs": []
     },
     {
@@ -1065,6 +1136,30 @@
       "duplicateInClubs": []
     },
     {
+      "clubId": "netherlands-eredivisie:3",
+      "playerName": "Mateo Chávez",
+      "wikidataQid": "Q124420330",
+      "clubWikidataQid": "Q191264",
+      "p54CurrentClub": null,
+      "p54Reason": "no_active_p54",
+      "p54ActiveClubStart": null,
+      "verification": "wikipedia_squad_no_p54",
+      "evidenceUrl": "https://nl.wikipedia.org/wiki/AZ_(voetbalclub)",
+      "duplicateInClubs": []
+    },
+    {
+      "clubId": "netherlands-eredivisie:5",
+      "playerName": "Sem Steijn",
+      "wikidataQid": "Q56787914",
+      "clubWikidataQid": "Q134241",
+      "p54CurrentClub": "Q24904",
+      "p54Reason": "single_active_p54",
+      "p54ActiveClubStart": "None",
+      "verification": "wikipedia_squad_stale_p54",
+      "evidenceUrl": "https://en.wikipedia.org/wiki/Feyenoord",
+      "duplicateInClubs": []
+    },
+    {
       "clubId": "netherlands-eredivisie:6",
       "playerName": "Mattijs Branderhorst",
       "wikidataQid": "Q21079295",
@@ -1110,6 +1205,30 @@
       "p54ActiveClubStart": null,
       "verification": "wikipedia_squad_no_p54",
       "evidenceUrl": "https://nl.wikipedia.org/wiki/FC_Twente",
+      "duplicateInClubs": []
+    },
+    {
+      "clubId": "netherlands-eredivisie:9",
+      "playerName": "Victor Jensen",
+      "wikidataQid": "Q47510517",
+      "clubWikidataQid": "Q24680",
+      "p54CurrentClub": "Q81888",
+      "p54Reason": "single_active_p54",
+      "p54ActiveClubStart": "None",
+      "verification": "wikipedia_squad_stale_p54",
+      "evidenceUrl": "https://en.wikipedia.org/wiki/FC_Utrecht",
+      "duplicateInClubs": []
+    },
+    {
+      "clubId": "netherlands-eredivisie:13",
+      "playerName": "Simon Graves",
+      "wikidataQid": "Q61062388",
+      "clubWikidataQid": "Q269151",
+      "p54CurrentClub": "Q729560",
+      "p54Reason": "single_active_p54",
+      "p54ActiveClubStart": "None",
+      "verification": "wikipedia_squad_stale_p54",
+      "evidenceUrl": "https://en.wikipedia.org/wiki/PEC_Zwolle",
       "duplicateInClubs": []
     },
     {
@@ -1170,6 +1289,18 @@
       "p54ActiveClubStart": "2016-01-01",
       "verification": "wikipedia_squad_stale_p54",
       "evidenceUrl": "https://en.wikipedia.org/wiki/G.D._Estoril_Praia",
+      "duplicateInClubs": []
+    },
+    {
+      "clubId": "portugal-liga-portugal:7",
+      "playerName": "Jeremy Arévalo",
+      "wikidataQid": "Q121410218",
+      "clubWikidataQid": "Q838134",
+      "p54CurrentClub": null,
+      "p54Reason": "no_active_p54",
+      "p54ActiveClubStart": null,
+      "verification": "wikipedia_squad_no_p54",
+      "evidenceUrl": "https://en.wikipedia.org/wiki/C.F._Estrela_da_Amadora",
       "duplicateInClubs": []
     },
     {
@@ -1302,6 +1433,18 @@
       "p54ActiveClubStart": null,
       "verification": "wikipedia_squad_no_p54",
       "evidenceUrl": "https://en.wikipedia.org/wiki/Deportivo_de_A_Coru%C3%B1a",
+      "duplicateInClubs": []
+    },
+    {
+      "clubId": "spain-la-liga:3",
+      "playerName": "Iñaki Williams",
+      "wikidataQid": "Q18608497",
+      "clubWikidataQid": "Q8687",
+      "p54CurrentClub": "Q738846",
+      "p54Reason": "latest_active_p54",
+      "p54ActiveClubStart": "2018-01-01",
+      "verification": "wikipedia_squad_stale_p54",
+      "evidenceUrl": "https://en.wikipedia.org/wiki/Athletic_Bilbao",
       "duplicateInClubs": []
     },
     {
@@ -1497,6 +1640,18 @@
       "duplicateInClubs": []
     },
     {
+      "clubId": "turkey-super-lig:7",
+      "playerName": "Abdülkerim Bardakçı",
+      "wikidataQid": "Q318069",
+      "clubWikidataQid": "Q495299",
+      "p54CurrentClub": "Q1624749",
+      "p54Reason": "latest_active_p54",
+      "p54ActiveClubStart": "2013-01-01",
+      "verification": "wikipedia_squad_stale_p54",
+      "evidenceUrl": "https://en.wikipedia.org/wiki/Galatasaray_S.K._(football)",
+      "duplicateInClubs": []
+    },
+    {
       "clubId": "turkey-super-lig:8",
       "playerName": "Abakar Sylla",
       "wikidataQid": "Q112115276",
@@ -1530,6 +1685,18 @@
       "p54ActiveClubStart": "None",
       "verification": "wikipedia_squad_stale_p54",
       "evidenceUrl": "https://en.wikipedia.org/wiki/%C4%B0stanbul_Ba%C5%9Fak%C5%9Fehir_F.K.",
+      "duplicateInClubs": []
+    },
+    {
+      "clubId": "turkey-super-lig:14",
+      "playerName": "Adil Demirbağ",
+      "wikidataQid": "Q38085271",
+      "clubWikidataQid": "Q513840",
+      "p54CurrentClub": "Q630348",
+      "p54Reason": "single_active_p54",
+      "p54ActiveClubStart": "None",
+      "verification": "wikipedia_squad_stale_p54",
+      "evidenceUrl": "https://en.wikipedia.org/wiki/Konyaspor",
       "duplicateInClubs": []
     },
     {
@@ -1822,10 +1989,8 @@
     },
     "france-ligue-1:16": {
       "total": 1,
-      "verified": 1,
-      "verifiedNames": [
-        "Niko Sigur"
-      ]
+      "verified": 0,
+      "verifiedNames": []
     },
     "france-ligue-1:17": {
       "total": 1,
@@ -1869,10 +2034,8 @@
     },
     "germany-bundesliga:5": {
       "total": 1,
-      "verified": 1,
-      "verifiedNames": [
-        "Isac Lidberg"
-      ]
+      "verified": 0,
+      "verifiedNames": []
     },
     "germany-bundesliga:6": {
       "total": 2,
@@ -1941,10 +2104,8 @@
     },
     "germany-bundesliga:16": {
       "total": 1,
-      "verified": 1,
-      "verifiedNames": [
-        "Hasan Kuruçay"
-      ]
+      "verified": 0,
+      "verifiedNames": []
     },
     "germany-bundesliga:17": {
       "total": 1,
@@ -2037,10 +2198,8 @@
     },
     "italy-serie-a:11": {
       "total": 1,
-      "verified": 1,
-      "verifiedNames": [
-        "Nuno Tavares"
-      ]
+      "verified": 0,
+      "verifiedNames": []
     },
     "italy-serie-a:12": {
       "total": 1,
@@ -2054,17 +2213,13 @@
     },
     "italy-serie-a:14": {
       "total": 1,
-      "verified": 1,
-      "verifiedNames": [
-        "Alex Meret"
-      ]
+      "verified": 0,
+      "verifiedNames": []
     },
     "italy-serie-a:15": {
       "total": 1,
-      "verified": 1,
-      "verifiedNames": [
-        "Benjamin Cremaschi"
-      ]
+      "verified": 0,
+      "verifiedNames": []
     },
     "italy-serie-a:16": {
       "total": 2,
@@ -2119,10 +2274,8 @@
     },
     "netherlands-eredivisie:3": {
       "total": 1,
-      "verified": 1,
-      "verifiedNames": [
-        "Mateo Chávez"
-      ]
+      "verified": 0,
+      "verifiedNames": []
     },
     "netherlands-eredivisie:4": {
       "total": 1,
@@ -2133,10 +2286,8 @@
     },
     "netherlands-eredivisie:5": {
       "total": 1,
-      "verified": 1,
-      "verifiedNames": [
-        "Sem Steijn"
-      ]
+      "verified": 0,
+      "verifiedNames": []
     },
     "netherlands-eredivisie:6": {
       "total": 3,
@@ -2160,10 +2311,8 @@
     },
     "netherlands-eredivisie:9": {
       "total": 1,
-      "verified": 1,
-      "verifiedNames": [
-        "Victor Jensen"
-      ]
+      "verified": 0,
+      "verifiedNames": []
     },
     "netherlands-eredivisie:10": {
       "total": 1,
@@ -2188,10 +2337,8 @@
     },
     "netherlands-eredivisie:13": {
       "total": 1,
-      "verified": 1,
-      "verifiedNames": [
-        "Simon Graves"
-      ]
+      "verified": 0,
+      "verifiedNames": []
     },
     "netherlands-eredivisie:14": {
       "total": 4,
@@ -2261,10 +2408,8 @@
     },
     "portugal-liga-portugal:7": {
       "total": 1,
-      "verified": 1,
-      "verifiedNames": [
-        "Jeremy Arévalo"
-      ]
+      "verified": 0,
+      "verifiedNames": []
     },
     "portugal-liga-portugal:8": {
       "total": 0,
@@ -2342,10 +2487,8 @@
     },
     "spain-la-liga:3": {
       "total": 1,
-      "verified": 1,
-      "verifiedNames": [
-        "Iñaki Williams"
-      ]
+      "verified": 0,
+      "verifiedNames": []
     },
     "spain-la-liga:4": {
       "total": 3,
@@ -2514,10 +2657,9 @@
     },
     "turkey-super-lig:7": {
       "total": 3,
-      "verified": 3,
+      "verified": 2,
       "verifiedNames": [
         "Barış Alper Yılmaz",
-        "Abdülkerim Bardakçı",
         "Rafael Leão"
       ]
     },
@@ -2562,10 +2704,8 @@
     },
     "turkey-super-lig:14": {
       "total": 1,
-      "verified": 1,
-      "verifiedNames": [
-        "Adil Demirbağ"
-      ]
+      "verified": 0,
+      "verifiedNames": []
     },
     "turkey-super-lig:15": {
       "total": 1,
