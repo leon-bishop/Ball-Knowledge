@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-13T05:38:08.646Z",
+  "checkedAt": "2026-12-13T05:41:03.877Z",
   "catalogUpdatedAt": "2026-12-13T05:38:03.095785+00:00",
   "totalClubs": 150,
   "trophyClubs": 69,
-  "covered": 67,
-  "missingCount": 2,
+  "covered": 54,
+  "missingCount": 15,
   "missing": [
     {
       "id": "england-premier-league:8",
@@ -14,11 +14,102 @@
       "approvedCrops": 0
     },
     {
+      "id": "france-ligue-1:16",
+      "club": "Toulouse",
+      "league": "france-ligue-1",
+      "catalogued": 1,
+      "approvedCrops": 1
+    },
+    {
+      "id": "germany-bundesliga:5",
+      "club": "Borussia Monchengladbach",
+      "league": "germany-bundesliga",
+      "catalogued": 1,
+      "approvedCrops": 1
+    },
+    {
+      "id": "germany-bundesliga:16",
+      "club": "Schalke 04",
+      "league": "germany-bundesliga",
+      "catalogued": 1,
+      "approvedCrops": 1
+    },
+    {
+      "id": "italy-serie-a:11",
+      "club": "Lazio",
+      "league": "italy-serie-a",
+      "catalogued": 1,
+      "approvedCrops": 1
+    },
+    {
+      "id": "italy-serie-a:14",
+      "club": "Napoli",
+      "league": "italy-serie-a",
+      "catalogued": 1,
+      "approvedCrops": 1
+    },
+    {
+      "id": "italy-serie-a:15",
+      "club": "Parma",
+      "league": "italy-serie-a",
+      "catalogued": 1,
+      "approvedCrops": 1
+    },
+    {
+      "id": "netherlands-eredivisie:3",
+      "club": "AZ Alkmaar",
+      "league": "netherlands-eredivisie",
+      "catalogued": 1,
+      "approvedCrops": 1
+    },
+    {
+      "id": "netherlands-eredivisie:5",
+      "club": "Feyenoord Rotterdam",
+      "league": "netherlands-eredivisie",
+      "catalogued": 1,
+      "approvedCrops": 1
+    },
+    {
+      "id": "netherlands-eredivisie:9",
+      "club": "FC Utrecht",
+      "league": "netherlands-eredivisie",
+      "catalogued": 1,
+      "approvedCrops": 1
+    },
+    {
+      "id": "netherlands-eredivisie:13",
+      "club": "PEC Zwolle",
+      "league": "netherlands-eredivisie",
+      "catalogued": 1,
+      "approvedCrops": 1
+    },
+    {
+      "id": "portugal-liga-portugal:7",
+      "club": "Estrela",
+      "league": "portugal-liga-portugal",
+      "catalogued": 1,
+      "approvedCrops": 1
+    },
+    {
       "id": "portugal-liga-portugal:12",
       "club": "Vitória Guimarães",
       "league": "portugal-liga-portugal",
       "catalogued": 0,
       "approvedCrops": 0
+    },
+    {
+      "id": "spain-la-liga:3",
+      "club": "Athletic Club",
+      "league": "spain-la-liga",
+      "catalogued": 1,
+      "approvedCrops": 1
+    },
+    {
+      "id": "turkey-super-lig:14",
+      "club": "Konyaspor",
+      "league": "turkey-super-lig",
+      "catalogued": 1,
+      "approvedCrops": 1
     }
   ],
   "verified": [
@@ -191,14 +282,6 @@
       ]
     },
     {
-      "id": "france-ligue-1:16",
-      "club": "Toulouse",
-      "league": "france-ligue-1",
-      "players": [
-        "Niko Sigur"
-      ]
-    },
-    {
       "id": "france-ligue-1:17",
       "club": "Lens",
       "league": "france-ligue-1",
@@ -221,14 +304,6 @@
       "players": [
         "Ismael Saibari",
         "Jonathan Tah"
-      ]
-    },
-    {
-      "id": "germany-bundesliga:5",
-      "club": "Borussia Monchengladbach",
-      "league": "germany-bundesliga",
-      "players": [
-        "Isac Lidberg"
       ]
     },
     {
@@ -262,14 +337,6 @@
       "league": "germany-bundesliga",
       "players": [
         "Bilal El Khannouss"
-      ]
-    },
-    {
-      "id": "germany-bundesliga:16",
-      "club": "Schalke 04",
-      "league": "germany-bundesliga",
-      "players": [
-        "Hasan Kuruçay"
       ]
     },
     {
@@ -324,30 +391,6 @@
       ]
     },
     {
-      "id": "italy-serie-a:11",
-      "club": "Lazio",
-      "league": "italy-serie-a",
-      "players": [
-        "Nuno Tavares"
-      ]
-    },
-    {
-      "id": "italy-serie-a:14",
-      "club": "Napoli",
-      "league": "italy-serie-a",
-      "players": [
-        "Alex Meret"
-      ]
-    },
-    {
-      "id": "italy-serie-a:15",
-      "club": "Parma",
-      "league": "italy-serie-a",
-      "players": [
-        "Benjamin Cremaschi"
-      ]
-    },
-    {
       "id": "italy-serie-a:18",
       "club": "Torino",
       "league": "italy-serie-a",
@@ -355,22 +398,6 @@
         "Emirhan İlkhan",
         "Nikola Vlašić",
         "Ardian Ismajli"
-      ]
-    },
-    {
-      "id": "netherlands-eredivisie:3",
-      "club": "AZ Alkmaar",
-      "league": "netherlands-eredivisie",
-      "players": [
-        "Mateo Chávez"
-      ]
-    },
-    {
-      "id": "netherlands-eredivisie:5",
-      "club": "Feyenoord Rotterdam",
-      "league": "netherlands-eredivisie",
-      "players": [
-        "Sem Steijn"
       ]
     },
     {
@@ -391,14 +418,6 @@
       ]
     },
     {
-      "id": "netherlands-eredivisie:9",
-      "club": "FC Utrecht",
-      "league": "netherlands-eredivisie",
-      "players": [
-        "Victor Jensen"
-      ]
-    },
-    {
       "id": "netherlands-eredivisie:10",
       "club": "FC Groningen",
       "league": "netherlands-eredivisie",
@@ -415,14 +434,6 @@
       ]
     },
     {
-      "id": "netherlands-eredivisie:13",
-      "club": "PEC Zwolle",
-      "league": "netherlands-eredivisie",
-      "players": [
-        "Simon Graves"
-      ]
-    },
-    {
       "id": "netherlands-eredivisie:18",
       "club": "Willem II",
       "league": "netherlands-eredivisie",
@@ -436,14 +447,6 @@
       "league": "portugal-liga-portugal",
       "players": [
         "Alexander Bah"
-      ]
-    },
-    {
-      "id": "portugal-liga-portugal:7",
-      "club": "Estrela",
-      "league": "portugal-liga-portugal",
-      "players": [
-        "Jeremy Arévalo"
       ]
     },
     {
@@ -469,14 +472,6 @@
       "players": [
         "Miguel Loureiro",
         "Diego Villares Yáñez"
-      ]
-    },
-    {
-      "id": "spain-la-liga:3",
-      "club": "Athletic Club",
-      "league": "spain-la-liga",
-      "players": [
-        "Iñaki Williams"
       ]
     },
     {
@@ -552,7 +547,6 @@
       "league": "turkey-super-lig",
       "players": [
         "Barış Alper Yılmaz",
-        "Abdülkerim Bardakçı",
         "Rafael Leão"
       ]
     },
@@ -579,14 +573,6 @@
       "league": "turkey-super-lig",
       "players": [
         "Ahmet Hasan Göcen"
-      ]
-    },
-    {
-      "id": "turkey-super-lig:14",
-      "club": "Konyaspor",
-      "league": "turkey-super-lig",
-      "players": [
-        "Adil Demirbağ"
       ]
     }
   ]
