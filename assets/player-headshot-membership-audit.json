@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-13T05:40:15.890308+00:00",
+  "checkedAt": "2026-12-14T06:05:38.211779+00:00",
   "rule": "Official current squad/loan evidence or matching active Wikidata club; Wikipedia-only records are not independently corroborated; cross-club duplicates excluded",
   "totalClubs": 150,
   "totalPlayers": 293,
@@ -8,13 +8,13 @@
   "wikipediaPagesUnavailable": 0,
   "uniquePlayers": 293,
   "verifiedClubsWithThree": 16,
-  "verifiedPlayers": 149,
-  "independentlyCorroboratedPlayers": 149,
-  "wikipediaOnlyPlayers": 142,
+  "verifiedPlayers": 148,
+  "independentlyCorroboratedPlayers": 148,
+  "wikipediaOnlyPlayers": 143,
   "statuses": {
     "wikipedia_squad_no_p54": 61,
-    "wikidata_current_club": 149,
-    "wikipedia_squad_stale_p54": 81,
+    "wikidata_current_club": 148,
+    "wikipedia_squad_stale_p54": 82,
     "recent_conflicting_club": 2
   },
   "conflictingPlayers": [],
@@ -905,6 +905,18 @@
       "p54ActiveClubStart": null,
       "verification": "wikipedia_squad_no_p54",
       "evidenceUrl": "https://en.wikipedia.org/wiki/SV_Werder_Bremen",
+      "duplicateInClubs": []
+    },
+    {
+      "clubId": "italy-serie-a:1",
+      "playerName": "Gonçalo Ramos",
+      "wikidataQid": "Q60621615",
+      "clubWikidataQid": "Q1543",
+      "p54CurrentClub": "Q179658",
+      "p54Reason": "latest_active_p54",
+      "p54ActiveClubStart": "2026-06-30",
+      "verification": "wikipedia_squad_stale_p54",
+      "evidenceUrl": "https://en.wikipedia.org/wiki/AC_Milan",
       "duplicateInClubs": []
     },
     {
@@ -2123,11 +2135,10 @@
     },
     "italy-serie-a:1": {
       "total": 4,
-      "verified": 4,
+      "verified": 3,
       "verifiedNames": [
         "Mike Maignan",
         "Omari Hutchinson",
-        "Gonçalo Ramos",
         "Koni De Winter"
       ]
     },
