@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "totalClubs": 2,
-  "clubsWithThree": 133,
+  "totalClubs": 15,
+  "clubsWithThree": 127,
   "clubsWithFour": 34,
-  "totalCurrentHeadshots": 293,
+  "totalCurrentHeadshots": 287,
   "clubs": {
     "england-premier-league:1": {
       "clubName": "Arsenal",
@@ -85,7 +85,7 @@
     },
     "england-premier-league:8": {
       "clubName": "Everton",
-      "checkedAt": "2026-12-13T05:36:52.837860+00:00",
+      "checkedAt": "2026-12-20T04:08:34.270395+00:00",
       "rosterNames": 41,
       "photoCandidates": 10,
       "sources": [
@@ -403,11 +403,12 @@
     },
     "france-ligue-1:16": {
       "clubName": "Toulouse",
-      "checkedAt": "2026-11-17T14:26:52.061071+00:00",
+      "checkedAt": "2026-12-20T04:09:48.414757+00:00",
       "rosterNames": 23,
-      "photoCandidates": 6,
+      "photoCandidates": 3,
       "sources": [
-        "https://en.wikipedia.org/wiki/Toulouse_FC"
+        "https://en.wikipedia.org/wiki/Toulouse_FC",
+        "https://www.wikidata.org/wiki/Q19518"
       ],
       "count": 1,
       "status": "ready"
@@ -477,14 +478,16 @@
     },
     "germany-bundesliga:5": {
       "clubName": "Borussia Monchengladbach",
-      "checkedAt": "2026-11-17T14:26:54.463695+00:00",
-      "rosterNames": 32,
-      "photoCandidates": 7,
+      "checkedAt": "2026-12-20T04:10:36.810811+00:00",
+      "rosterNames": 35,
+      "photoCandidates": 18,
       "sources": [
-        "https://en.wikipedia.org/wiki/Borussia_M%C3%B6nchengladbach"
+        "https://en.wikipedia.org/wiki/Borussia_M%C3%B6nchengladbach",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Borussia_M%C3%B6nchengladbach_season",
+        "https://de.wikipedia.org/wiki/Borussia_M%C3%B6nchengladbach"
       ],
-      "count": 1,
-      "status": "ready"
+      "count": 0,
+      "status": "insufficient_licensed_face_crops"
     },
     "germany-bundesliga:6": {
       "clubName": "Eintracht Frankfurt",
@@ -605,11 +608,13 @@
     },
     "germany-bundesliga:16": {
       "clubName": "Schalke 04",
-      "checkedAt": "2026-11-17T14:26:57.128374+00:00",
-      "rosterNames": 27,
-      "photoCandidates": 9,
+      "checkedAt": "2026-12-20T04:12:25.443055+00:00",
+      "rosterNames": 28,
+      "photoCandidates": 16,
       "sources": [
-        "https://en.wikipedia.org/wiki/FC_Schalke_04"
+        "https://en.wikipedia.org/wiki/FC_Schalke_04",
+        "https://de.wikipedia.org/wiki/FC_Schalke_04",
+        "https://www.wikidata.org/wiki/Q32494"
       ],
       "count": 1,
       "status": "ready"
@@ -757,14 +762,16 @@
     },
     "italy-serie-a:11": {
       "clubName": "Lazio",
-      "checkedAt": "2026-11-17T14:28:21.574758+00:00",
-      "rosterNames": 31,
-      "photoCandidates": 7,
+      "checkedAt": "2026-12-20T04:13:59.326207+00:00",
+      "rosterNames": 61,
+      "photoCandidates": 16,
       "sources": [
-        "https://en.wikipedia.org/wiki/SS_Lazio"
+        "https://en.wikipedia.org/wiki/SS_Lazio",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_SS_Lazio_season",
+        "https://it.wikipedia.org/wiki/Societ%C3%A0_Sportiva_Lazio"
       ],
-      "count": 1,
-      "status": "ready"
+      "count": 0,
+      "status": "insufficient_licensed_face_crops"
     },
     "italy-serie-a:12": {
       "clubName": "Lecce",
@@ -793,25 +800,29 @@
     },
     "italy-serie-a:14": {
       "clubName": "Napoli",
-      "checkedAt": "2026-11-17T14:28:24.415113+00:00",
+      "checkedAt": "2026-12-20T04:15:42.660483+00:00",
       "rosterNames": 27,
-      "photoCandidates": 15,
+      "photoCandidates": 45,
       "sources": [
-        "https://en.wikipedia.org/wiki/SSC_Napoli"
+        "https://en.wikipedia.org/wiki/SSC_Napoli",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_SSC_Napoli_season",
+        "https://it.wikipedia.org/wiki/Societ%C3%A0_Sportiva_Calcio_Napoli",
+        "https://www.wikidata.org/wiki/Q2641"
       ],
       "count": 1,
       "status": "ready"
     },
     "italy-serie-a:15": {
       "clubName": "Parma",
-      "checkedAt": "2026-11-17T14:28:28.487529+00:00",
+      "checkedAt": "2026-12-20T04:16:22.332288+00:00",
       "rosterNames": 28,
       "photoCandidates": 2,
       "sources": [
-        "https://en.wikipedia.org/wiki/Parma_Calcio_1913"
+        "https://en.wikipedia.org/wiki/Parma_Calcio_1913",
+        "https://it.wikipedia.org/wiki/Parma_Calcio_1913"
       ],
-      "count": 1,
-      "status": "ready"
+      "count": 0,
+      "status": "insufficient_licensed_face_crops"
     },
     "italy-serie-a:16": {
       "clubName": "AS Roma",
@@ -898,11 +909,12 @@
     },
     "netherlands-eredivisie:3": {
       "clubName": "AZ Alkmaar",
-      "checkedAt": "2026-11-17T14:28:41.457590+00:00",
+      "checkedAt": "2026-12-20T04:16:57.856119+00:00",
       "rosterNames": 48,
-      "photoCandidates": 4,
+      "photoCandidates": 2,
       "sources": [
-        "https://nl.wikipedia.org/wiki/AZ_(voetbalclub)"
+        "https://nl.wikipedia.org/wiki/AZ_(voetbalclub)",
+        "https://www.wikidata.org/wiki/Q191264"
       ],
       "count": 1,
       "status": "ready"
@@ -921,14 +933,15 @@
     },
     "netherlands-eredivisie:5": {
       "clubName": "Feyenoord Rotterdam",
-      "checkedAt": "2026-11-17T14:28:48.432628+00:00",
-      "rosterNames": 29,
-      "photoCandidates": 5,
+      "checkedAt": "2026-12-20T04:18:19.596263+00:00",
+      "rosterNames": 65,
+      "photoCandidates": 8,
       "sources": [
-        "https://en.wikipedia.org/wiki/Feyenoord"
+        "https://en.wikipedia.org/wiki/Feyenoord",
+        "https://nl.wikipedia.org/wiki/Feyenoord"
       ],
-      "count": 1,
-      "status": "ready"
+      "count": 0,
+      "status": "insufficient_licensed_face_crops"
     },
     "netherlands-eredivisie:6": {
       "clubName": "Fortuna Sittard",
@@ -970,11 +983,14 @@
     },
     "netherlands-eredivisie:9": {
       "clubName": "FC Utrecht",
-      "checkedAt": "2026-11-17T14:28:45.863120+00:00",
-      "rosterNames": 28,
-      "photoCandidates": 4,
+      "checkedAt": "2026-12-20T04:17:25.001677+00:00",
+      "rosterNames": 52,
+      "photoCandidates": 6,
       "sources": [
-        "https://en.wikipedia.org/wiki/FC_Utrecht"
+        "https://en.wikipedia.org/wiki/FC_Utrecht",
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_FC_Utrecht_season",
+        "https://nl.wikipedia.org/wiki/FC_Utrecht",
+        "https://www.wikidata.org/wiki/Q24680"
       ],
       "count": 1,
       "status": "ready"
@@ -1018,11 +1034,13 @@
     },
     "netherlands-eredivisie:13": {
       "clubName": "PEC Zwolle",
-      "checkedAt": "2026-11-17T14:29:57.785565+00:00",
-      "rosterNames": 22,
-      "photoCandidates": 2,
+      "checkedAt": "2026-12-20T04:19:41.722587+00:00",
+      "rosterNames": 58,
+      "photoCandidates": 1,
       "sources": [
-        "https://en.wikipedia.org/wiki/PEC_Zwolle"
+        "https://en.wikipedia.org/wiki/PEC_Zwolle",
+        "https://nl.wikipedia.org/wiki/PEC_Zwolle",
+        "https://www.wikidata.org/wiki/Q269151"
       ],
       "count": 1,
       "status": "ready"
@@ -1158,14 +1176,14 @@
     },
     "portugal-liga-portugal:7": {
       "clubName": "Estrela",
-      "checkedAt": "2026-11-17T14:30:19.998845+00:00",
-      "rosterNames": 22,
-      "photoCandidates": 2,
+      "checkedAt": "2026-12-20T04:20:04.247772+00:00",
+      "rosterNames": 30,
+      "photoCandidates": 0,
       "sources": [
         "https://en.wikipedia.org/wiki/C.F._Estrela_da_Amadora"
       ],
-      "count": 1,
-      "status": "ready"
+      "count": 0,
+      "status": "insufficient_licensed_face_crops"
     },
     "portugal-liga-portugal:8": {
       "clubName": "FC Famalicão",
@@ -1214,7 +1232,7 @@
     },
     "portugal-liga-portugal:12": {
       "clubName": "Vitória Guimarães",
-      "checkedAt": "2026-12-13T05:37:53.281601+00:00",
+      "checkedAt": "2026-12-20T04:20:10.056867+00:00",
       "rosterNames": 28,
       "photoCandidates": 0,
       "sources": [
@@ -1319,11 +1337,13 @@
     },
     "spain-la-liga:3": {
       "clubName": "Athletic Club",
-      "checkedAt": "2026-11-17T14:31:01.295261+00:00",
-      "rosterNames": 29,
-      "photoCandidates": 7,
+      "checkedAt": "2026-12-20T04:20:24.422806+00:00",
+      "rosterNames": 65,
+      "photoCandidates": 8,
       "sources": [
-        "https://en.wikipedia.org/wiki/Athletic_Bilbao"
+        "https://en.wikipedia.org/wiki/Athletic_Bilbao",
+        "https://es.wikipedia.org/wiki/Athletic_Club",
+        "https://www.wikidata.org/wiki/Q8687"
       ],
       "count": 1,
       "status": "ready"
@@ -1688,14 +1708,14 @@
     },
     "turkey-super-lig:14": {
       "clubName": "Konyaspor",
-      "checkedAt": "2026-11-17T14:31:38.392446+00:00",
+      "checkedAt": "2026-12-20T04:21:36.955260+00:00",
       "rosterNames": 22,
-      "photoCandidates": 6,
+      "photoCandidates": 2,
       "sources": [
         "https://en.wikipedia.org/wiki/Konyaspor"
       ],
-      "count": 1,
-      "status": "ready"
+      "count": 0,
+      "status": "insufficient_licensed_face_crops"
     },
     "turkey-super-lig:15": {
       "clubName": "Çaykur Rizespor",
@@ -1743,5 +1763,5 @@
       "status": "insufficient_licensed_face_crops"
     }
   },
-  "lastUpdated": "2026-12-13T05:38:03.095785+00:00"
+  "lastUpdated": "2026-12-20T04:22:05.884636+00:00"
 }

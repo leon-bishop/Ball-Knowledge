@@ -571,7 +571,7 @@
       "clubWikidataQid": "Q5794",
       "players": [],
       "rosterSource": "https://en.wikipedia.org/wiki/Everton_F.C.",
-      "checkedAt": "2026-12-13T05:36:52.837860+00:00"
+      "checkedAt": "2026-12-20T04:08:34.270395+00:00"
     },
     "england-premier-league:9": {
       "clubName": "Fulham",
@@ -1974,29 +1974,29 @@
       "players": [
         {
           "clubId": "france-ligue-1:16",
-          "playerName": "Niko Sigur",
-          "wikidataQid": "Q117830854",
+          "playerName": "Abdelhamid Bouchouk",
+          "wikidataQid": "Q2821049",
           "clubWikidataQid": "Q19518",
-          "photoUrl": "./assets/player-headshots/france-ligue-1-16--Q117830854.jpg",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Niko_Sigur_Canada_v_Qatar_18_June_2026-086.jpg",
+          "photoUrl": "./assets/player-headshots/france-ligue-1-16--Q2821049.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2-3.1.57._Foot._TFC._(Journal_Toulouse_Football)_(1957)_-_53Fi6419_(Bouchouk).jpg",
           "license": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "author": "Bryan Berlin",
-          "membershipSource": "https://en.wikipedia.org/wiki/Toulouse_FC",
-          "membershipSection": "current squad",
-          "membershipHeading": "current squad",
-          "verifiedCurrent": false,
+          "author": "André Cros",
+          "membershipSource": "https://www.wikidata.org/wiki/Q2821049",
+          "membershipSection": "wikidata current club",
+          "membershipHeading": "Active P54 current-club statement",
+          "verifiedCurrent": true,
           "faceCrop": true,
           "faceQualityVerified": true,
           "modified": true,
-          "associationType": "current_squad_wikipedia_section",
-          "rosterVerification": "wikipedia_squad_stale_p54",
-          "verifiedAt": "2026-12-14T06:05:38.211779+00:00",
-          "secondaryRosterSource": "https://en.wikipedia.org/wiki/Toulouse_FC"
+          "rosterVerification": "wikidata_current_club",
+          "verifiedAt": "2026-12-20T04:10:36.263331+00:00",
+          "secondaryRosterSource": "https://www.wikidata.org/wiki/Q2821049",
+          "associationType": "wikidata_current_P54_and_commons_P18"
         }
       ],
       "rosterSource": "https://en.wikipedia.org/wiki/Toulouse_FC",
-      "checkedAt": "2026-12-07T05:30:44.320786+00:00"
+      "checkedAt": "2026-12-20T04:09:48.414757+00:00"
     },
     "france-ligue-1:17": {
       "clubName": "Lens",
@@ -2486,32 +2486,9 @@
     "germany-bundesliga:5": {
       "clubName": "Borussia Monchengladbach",
       "clubWikidataQid": "Q101959",
-      "players": [
-        {
-          "clubId": "germany-bundesliga:5",
-          "playerName": "Isac Lidberg",
-          "wikidataQid": "Q21860037",
-          "clubWikidataQid": "Q101959",
-          "photoUrl": "./assets/player-headshots/germany-bundesliga-5--Q21860037.jpg",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Isac_Lidberg_-_Go_Ahead_Eagles_-_FC_Volendam_-_52914784076_(2023).jpg",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-          "author": "Carlo Bruil Fotografie",
-          "membershipSource": "https://en.wikipedia.org/wiki/Borussia_M%C3%B6nchengladbach",
-          "membershipSection": "current squad",
-          "membershipHeading": "current squad",
-          "verifiedCurrent": false,
-          "faceCrop": true,
-          "faceQualityVerified": true,
-          "modified": true,
-          "associationType": "current_squad_wikipedia_section",
-          "rosterVerification": "wikipedia_squad_stale_p54",
-          "verifiedAt": "2026-12-14T06:05:38.211779+00:00",
-          "secondaryRosterSource": "https://en.wikipedia.org/wiki/Borussia_M%C3%B6nchengladbach"
-        }
-      ],
+      "players": [],
       "rosterSource": "https://en.wikipedia.org/wiki/Borussia_M%C3%B6nchengladbach",
-      "checkedAt": "2026-12-07T05:30:44.320786+00:00"
+      "checkedAt": "2026-12-20T04:10:36.810811+00:00"
     },
     "germany-bundesliga:6": {
       "clubName": "Eintracht Frankfurt",
@@ -3215,29 +3192,29 @@
       "players": [
         {
           "clubId": "germany-bundesliga:16",
-          "playerName": "Hasan Kuruçay",
-          "wikidataQid": "Q47003664",
+          "playerName": "Fabian Giefer",
+          "wikidataQid": "Q692073",
           "clubWikidataQid": "Q32494",
-          "photoUrl": "./assets/player-headshots/germany-bundesliga-16--Q47003664.jpg",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:HasanKurucay.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "author": "Silesia711",
-          "membershipSource": "https://en.wikipedia.org/wiki/FC_Schalke_04",
-          "membershipSection": "current squad",
-          "membershipHeading": "current squad",
-          "verifiedCurrent": false,
+          "photoUrl": "./assets/player-headshots/germany-bundesliga-16--Q692073.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fabian_Giefer.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Fuguito",
+          "membershipSource": "https://www.wikidata.org/wiki/Q692073",
+          "membershipSection": "wikidata current club",
+          "membershipHeading": "Active P54 current-club statement",
+          "verifiedCurrent": true,
           "faceCrop": true,
           "faceQualityVerified": true,
           "modified": true,
-          "associationType": "current_squad_wikipedia_section",
-          "rosterVerification": "wikipedia_squad_no_p54",
-          "verifiedAt": "2026-12-14T06:05:38.211779+00:00",
-          "secondaryRosterSource": "https://en.wikipedia.org/wiki/FC_Schalke_04"
+          "rosterVerification": "wikidata_current_club",
+          "verifiedAt": "2026-12-20T04:13:58.737154+00:00",
+          "secondaryRosterSource": "https://www.wikidata.org/wiki/Q692073",
+          "associationType": "wikidata_current_P54_and_commons_P18"
         }
       ],
       "rosterSource": "https://en.wikipedia.org/wiki/FC_Schalke_04",
-      "checkedAt": "2026-12-07T05:30:44.320786+00:00"
+      "checkedAt": "2026-12-20T04:12:25.443055+00:00"
     },
     "germany-bundesliga:17": {
       "clubName": "FC Union Berlin",
@@ -3976,32 +3953,9 @@
     "italy-serie-a:11": {
       "clubName": "Lazio",
       "clubWikidataQid": "Q2609",
-      "players": [
-        {
-          "clubId": "italy-serie-a:11",
-          "playerName": "Nuno Tavares",
-          "wikidataQid": "Q60676459",
-          "clubWikidataQid": "Q2609",
-          "photoUrl": "./assets/player-headshots/italy-serie-a-11--Q60676459.jpg",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nuno_Tavares_2019.png",
-          "license": "CC BY 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-          "author": "Sport Lisboa e Benfica",
-          "membershipSource": "https://en.wikipedia.org/wiki/SS_Lazio",
-          "membershipSection": "current squad",
-          "membershipHeading": "current squad",
-          "verifiedCurrent": false,
-          "faceCrop": true,
-          "faceQualityVerified": true,
-          "modified": true,
-          "associationType": "current_squad_wikipedia_section",
-          "rosterVerification": "wikipedia_squad_stale_p54",
-          "verifiedAt": "2026-12-14T06:05:38.211779+00:00",
-          "secondaryRosterSource": "https://en.wikipedia.org/wiki/SS_Lazio"
-        }
-      ],
+      "players": [],
       "rosterSource": "https://en.wikipedia.org/wiki/SS_Lazio",
-      "checkedAt": "2026-12-07T05:30:44.320786+00:00"
+      "checkedAt": "2026-12-20T04:13:59.326207+00:00"
     },
     "italy-serie-a:12": {
       "clubName": "Lecce",
@@ -4091,59 +4045,36 @@
       "players": [
         {
           "clubId": "italy-serie-a:14",
-          "playerName": "Alex Meret",
-          "wikidataQid": "Q21622039",
+          "playerName": "Matteo Politano",
+          "wikidataQid": "Q6789694",
           "clubWikidataQid": "Q2641",
-          "photoUrl": "./assets/player-headshots/italy-serie-a-14--Q21622039.jpg",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alex_Meret_(cropped).jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "author": "Rapallo80",
-          "membershipSource": "https://en.wikipedia.org/wiki/SSC_Napoli",
-          "membershipSection": "current squad",
-          "membershipHeading": "current squad",
-          "verifiedCurrent": false,
+          "photoUrl": "./assets/player-headshots/italy-serie-a-14--Q6789694.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Politano_con_uno_striscione_per_Spinazzola.jpg",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "author": "Bicibite67",
+          "membershipSource": "https://www.wikidata.org/wiki/Q6789694",
+          "membershipSection": "wikidata current club",
+          "membershipHeading": "Active P54 current-club statement",
+          "verifiedCurrent": true,
           "faceCrop": true,
           "faceQualityVerified": true,
           "modified": true,
-          "associationType": "current_squad_wikipedia_section",
-          "rosterVerification": "wikipedia_squad_stale_p54",
-          "verifiedAt": "2026-12-14T06:05:38.211779+00:00",
-          "secondaryRosterSource": "https://en.wikipedia.org/wiki/SSC_Napoli"
+          "rosterVerification": "wikidata_current_club",
+          "verifiedAt": "2026-12-20T04:16:21.699379+00:00",
+          "secondaryRosterSource": "https://www.wikidata.org/wiki/Q6789694",
+          "associationType": "wikidata_current_P54_and_commons_P18"
         }
       ],
       "rosterSource": "https://en.wikipedia.org/wiki/SSC_Napoli",
-      "checkedAt": "2026-12-07T05:30:44.320786+00:00"
+      "checkedAt": "2026-12-20T04:15:42.660483+00:00"
     },
     "italy-serie-a:15": {
       "clubName": "Parma",
       "clubWikidataQid": "Q2693",
-      "players": [
-        {
-          "clubId": "italy-serie-a:15",
-          "playerName": "Benjamin Cremaschi",
-          "wikidataQid": "Q116980096",
-          "clubWikidataQid": "Q2693",
-          "photoUrl": "./assets/player-headshots/italy-serie-a-15--Q116980096.jpg",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Benjamin_Cremaschi_NE_Revolution_Inter_Miami_7.9.25-014.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "author": "Bryan Berlin",
-          "membershipSource": "https://en.wikipedia.org/wiki/Parma_Calcio_1913",
-          "membershipSection": "current squad",
-          "membershipHeading": "current squad",
-          "verifiedCurrent": false,
-          "faceCrop": true,
-          "faceQualityVerified": true,
-          "modified": true,
-          "associationType": "current_squad_wikipedia_and_commons_named_person_category",
-          "rosterVerification": "wikipedia_squad_no_p54",
-          "verifiedAt": "2026-12-14T06:05:38.211779+00:00",
-          "secondaryRosterSource": "https://en.wikipedia.org/wiki/Parma_Calcio_1913"
-        }
-      ],
+      "players": [],
       "rosterSource": "https://en.wikipedia.org/wiki/Parma_Calcio_1913",
-      "checkedAt": "2026-12-07T05:30:44.320786+00:00"
+      "checkedAt": "2026-12-20T04:16:22.332288+00:00"
     },
     "italy-serie-a:16": {
       "clubName": "AS Roma",
@@ -4558,29 +4489,29 @@
       "players": [
         {
           "clubId": "netherlands-eredivisie:3",
-          "playerName": "Mateo Chávez",
-          "wikidataQid": "Q124420330",
+          "playerName": "Gino Coutinho",
+          "wikidataQid": "Q182160",
           "clubWikidataQid": "Q191264",
-          "photoUrl": "./assets/player-headshots/netherlands-eredivisie-3--Q124420330.jpg",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mateo_Ch%C3%A1vez.png",
-          "license": "CC BY 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-          "author": "Selección Nacional de México",
-          "membershipSource": "https://nl.wikipedia.org/wiki/AZ_(voetbalclub)",
-          "membershipSection": "selectie",
-          "membershipHeading": "selectie",
-          "verifiedCurrent": false,
+          "photoUrl": "./assets/player-headshots/netherlands-eredivisie-3--Q182160.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gino_Coutinho_(2012).jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "author": "Richard Mulder",
+          "membershipSource": "https://www.wikidata.org/wiki/Q182160",
+          "membershipSection": "wikidata current club",
+          "membershipHeading": "Active P54 current-club statement",
+          "verifiedCurrent": true,
           "faceCrop": true,
           "faceQualityVerified": true,
           "modified": true,
-          "associationType": "current_squad_wikipedia_section",
-          "rosterVerification": "wikipedia_squad_no_p54",
-          "verifiedAt": "2026-12-14T06:05:38.211779+00:00",
-          "secondaryRosterSource": "https://nl.wikipedia.org/wiki/AZ_(voetbalclub)"
+          "rosterVerification": "wikidata_current_club",
+          "verifiedAt": "2026-12-20T04:17:24.408223+00:00",
+          "secondaryRosterSource": "https://www.wikidata.org/wiki/Q182160",
+          "associationType": "wikidata_current_P54_and_commons_P18"
         }
       ],
       "rosterSource": "https://nl.wikipedia.org/wiki/AZ_(voetbalclub)",
-      "checkedAt": "2026-12-07T05:30:44.320786+00:00"
+      "checkedAt": "2026-12-20T04:16:57.856119+00:00"
     },
     "netherlands-eredivisie:4": {
       "clubName": "Excelsior",
@@ -4615,32 +4546,9 @@
     "netherlands-eredivisie:5": {
       "clubName": "Feyenoord Rotterdam",
       "clubWikidataQid": "Q134241",
-      "players": [
-        {
-          "clubId": "netherlands-eredivisie:5",
-          "playerName": "Sem Steijn",
-          "wikidataQid": "Q56787914",
-          "clubWikidataQid": "Q134241",
-          "photoUrl": "./assets/player-headshots/netherlands-eredivisie-5--Q56787914.jpg",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sem_steijn-1672745571.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "author": "Hans Reefman",
-          "membershipSource": "https://en.wikipedia.org/wiki/Feyenoord",
-          "membershipSection": "current squad",
-          "membershipHeading": "current squad",
-          "verifiedCurrent": false,
-          "faceCrop": true,
-          "faceQualityVerified": true,
-          "modified": true,
-          "associationType": "current_squad_wikipedia_section",
-          "rosterVerification": "wikipedia_squad_stale_p54",
-          "verifiedAt": "2026-12-14T06:05:38.211779+00:00",
-          "secondaryRosterSource": "https://en.wikipedia.org/wiki/Feyenoord"
-        }
-      ],
+      "players": [],
       "rosterSource": "https://en.wikipedia.org/wiki/Feyenoord",
-      "checkedAt": "2026-12-07T05:30:44.320786+00:00"
+      "checkedAt": "2026-12-20T04:18:19.596263+00:00"
     },
     "netherlands-eredivisie:6": {
       "clubName": "Fortuna Sittard",
@@ -4826,29 +4734,29 @@
       "players": [
         {
           "clubId": "netherlands-eredivisie:9",
-          "playerName": "Victor Jensen",
-          "wikidataQid": "Q47510517",
+          "playerName": "Giovanni Troupée",
+          "wikidataQid": "Q19943017",
           "clubWikidataQid": "Q24680",
-          "photoUrl": "./assets/player-headshots/netherlands-eredivisie-9--Q47510517.jpg",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:GAE_-_FC_Utrecht_-Victor_Jensen).jpg",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-          "author": "Carlo Bruil Fotografie",
-          "membershipSource": "https://en.wikipedia.org/wiki/FC_Utrecht",
-          "membershipSection": "current squad",
-          "membershipHeading": "current squad",
-          "verifiedCurrent": false,
+          "photoUrl": "./assets/player-headshots/netherlands-eredivisie-9--Q19943017.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giovanni_Troup%C3%A9e_2019.jpg",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "author": "FCUFAN",
+          "membershipSource": "https://www.wikidata.org/wiki/Q19943017",
+          "membershipSection": "wikidata current club",
+          "membershipHeading": "Active P54 current-club statement",
+          "verifiedCurrent": true,
           "faceCrop": true,
           "faceQualityVerified": true,
           "modified": true,
-          "associationType": "current_squad_wikipedia_section",
-          "rosterVerification": "wikipedia_squad_stale_p54",
-          "verifiedAt": "2026-12-14T06:05:38.211779+00:00",
-          "secondaryRosterSource": "https://en.wikipedia.org/wiki/FC_Utrecht"
+          "rosterVerification": "wikidata_current_club",
+          "verifiedAt": "2026-12-20T04:18:19.038712+00:00",
+          "secondaryRosterSource": "https://www.wikidata.org/wiki/Q19943017",
+          "associationType": "wikidata_current_P54_and_commons_P18"
         }
       ],
       "rosterSource": "https://en.wikipedia.org/wiki/FC_Utrecht",
-      "checkedAt": "2026-12-07T05:30:44.320786+00:00"
+      "checkedAt": "2026-12-20T04:17:25.001677+00:00"
     },
     "netherlands-eredivisie:10": {
       "clubName": "FC Groningen",
@@ -4946,29 +4854,29 @@
       "players": [
         {
           "clubId": "netherlands-eredivisie:13",
-          "playerName": "Simon Graves",
-          "wikidataQid": "Q61062388",
+          "playerName": "Lars Veldwijk",
+          "wikidataQid": "Q2454232",
           "clubWikidataQid": "Q269151",
-          "photoUrl": "./assets/player-headshots/netherlands-eredivisie-13--Q61062388.jpg",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Simonjensen.jpg",
-          "license": "CC BY-SA 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "author": "Ajeees",
-          "membershipSource": "https://en.wikipedia.org/wiki/PEC_Zwolle",
-          "membershipSection": "current squad",
-          "membershipHeading": "current squad",
-          "verifiedCurrent": false,
+          "photoUrl": "./assets/player-headshots/netherlands-eredivisie-13--Q2454232.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lars_Veldwijk.jpg",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "author": "Nottingham Forest F.C.",
+          "membershipSource": "https://www.wikidata.org/wiki/Q2454232",
+          "membershipSection": "wikidata current club",
+          "membershipHeading": "Active P54 current-club statement",
+          "verifiedCurrent": true,
           "faceCrop": true,
           "faceQualityVerified": true,
           "modified": true,
-          "associationType": "current_squad_wikipedia_section",
-          "rosterVerification": "wikipedia_squad_stale_p54",
-          "verifiedAt": "2026-12-14T06:05:38.211779+00:00",
-          "secondaryRosterSource": "https://en.wikipedia.org/wiki/PEC_Zwolle"
+          "rosterVerification": "wikidata_current_club",
+          "verifiedAt": "2026-12-20T04:20:03.634922+00:00",
+          "secondaryRosterSource": "https://www.wikidata.org/wiki/Q2454232",
+          "associationType": "wikidata_current_P54_and_commons_P18"
         }
       ],
       "rosterSource": "https://en.wikipedia.org/wiki/PEC_Zwolle",
-      "checkedAt": "2026-12-07T05:30:44.320786+00:00"
+      "checkedAt": "2026-12-20T04:19:41.722587+00:00"
     },
     "netherlands-eredivisie:14": {
       "clubName": "PSV Eindhoven",
@@ -5321,32 +5229,9 @@
     "portugal-liga-portugal:7": {
       "clubName": "Estrela",
       "clubWikidataQid": "Q838134",
-      "players": [
-        {
-          "clubId": "portugal-liga-portugal:7",
-          "playerName": "Jeremy Arévalo",
-          "wikidataQid": "Q121410218",
-          "clubWikidataQid": "Q838134",
-          "photoUrl": "./assets/player-headshots/portugal-liga-portugal-7--Q121410218.jpg",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jeremy_Arevalo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-44.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "author": "Bryan Berlin",
-          "membershipSource": "https://en.wikipedia.org/wiki/C.F._Estrela_da_Amadora",
-          "membershipSection": "current squad",
-          "membershipHeading": "current squad",
-          "verifiedCurrent": false,
-          "faceCrop": true,
-          "faceQualityVerified": true,
-          "modified": true,
-          "associationType": "current_squad_wikipedia_section",
-          "rosterVerification": "wikipedia_squad_no_p54",
-          "verifiedAt": "2026-12-14T06:05:38.211779+00:00",
-          "secondaryRosterSource": "https://en.wikipedia.org/wiki/C.F._Estrela_da_Amadora"
-        }
-      ],
+      "players": [],
       "rosterSource": "https://en.wikipedia.org/wiki/C.F._Estrela_da_Amadora",
-      "checkedAt": "2026-12-07T05:30:44.320786+00:00"
+      "checkedAt": "2026-12-20T04:20:04.247772+00:00"
     },
     "portugal-liga-portugal:8": {
       "clubName": "FC Famalicão",
@@ -5426,7 +5311,7 @@
       "clubWikidataQid": "Q223450",
       "players": [],
       "rosterSource": "https://en.wikipedia.org/wiki/Vit%C3%B3ria_S.C.",
-      "checkedAt": "2026-12-13T05:37:53.281601+00:00"
+      "checkedAt": "2026-12-20T04:20:10.056867+00:00"
     },
     "portugal-liga-portugal:13": {
       "clubName": "Moreirense",
@@ -5804,29 +5689,29 @@
       "players": [
         {
           "clubId": "spain-la-liga:3",
-          "playerName": "Iñaki Williams",
-          "wikidataQid": "Q18608497",
+          "playerName": "Marta Unzué",
+          "wikidataQid": "Q21872780",
           "clubWikidataQid": "Q8687",
-          "photoUrl": "./assets/player-headshots/spain-la-liga-3--Q18608497.jpg",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inaki_Williams_England_v_Ghana_23_June_2026-154.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "author": "Bryan Berlin",
-          "membershipSource": "https://en.wikipedia.org/wiki/Athletic_Bilbao",
-          "membershipSection": "current squad",
-          "membershipHeading": "current squad",
-          "verifiedCurrent": false,
+          "photoUrl": "./assets/player-headshots/spain-la-liga-3--Q21872780.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marta_Unzu%C3%A9_(cropped).jpg",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "author": "Xavier Rondón Medina",
+          "membershipSource": "https://www.wikidata.org/wiki/Q21872780",
+          "membershipSection": "wikidata current club",
+          "membershipHeading": "Active P54 current-club statement",
+          "verifiedCurrent": true,
           "faceCrop": true,
           "faceQualityVerified": true,
           "modified": true,
-          "associationType": "current_squad_wikipedia_section",
-          "rosterVerification": "wikipedia_squad_stale_p54",
-          "verifiedAt": "2026-12-14T06:05:38.211779+00:00",
-          "secondaryRosterSource": "https://en.wikipedia.org/wiki/Athletic_Bilbao"
+          "rosterVerification": "wikidata_current_club",
+          "verifiedAt": "2026-12-20T04:21:36.414695+00:00",
+          "secondaryRosterSource": "https://www.wikidata.org/wiki/Q21872780",
+          "associationType": "wikidata_current_P54_and_commons_P18"
         }
       ],
       "rosterSource": "https://en.wikipedia.org/wiki/Athletic_Bilbao",
-      "checkedAt": "2026-12-07T05:30:44.320786+00:00"
+      "checkedAt": "2026-12-20T04:20:24.422806+00:00"
     },
     "spain-la-liga:4": {
       "clubName": "Atlético Madrid",
@@ -7406,32 +7291,9 @@
     "turkey-super-lig:14": {
       "clubName": "Konyaspor",
       "clubWikidataQid": "Q513840",
-      "players": [
-        {
-          "clubId": "turkey-super-lig:14",
-          "playerName": "Adil Demirbağ",
-          "wikidataQid": "Q38085271",
-          "clubWikidataQid": "Q513840",
-          "photoUrl": "./assets/player-headshots/turkey-super-lig-14--Q38085271.jpg",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adil_Demirba%C4%9F_-_beIN-Sports-Reklam_(2021)_(cropped).png",
-          "license": "CC BY 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-          "author": "beIN SPORTS Türkiye",
-          "membershipSource": "https://en.wikipedia.org/wiki/Konyaspor",
-          "membershipSection": "current squad",
-          "membershipHeading": "current squad",
-          "verifiedCurrent": false,
-          "faceCrop": true,
-          "faceQualityVerified": true,
-          "modified": true,
-          "associationType": "current_squad_wikipedia_section",
-          "rosterVerification": "wikipedia_squad_stale_p54",
-          "verifiedAt": "2026-12-14T06:05:38.211779+00:00",
-          "secondaryRosterSource": "https://en.wikipedia.org/wiki/Konyaspor"
-        }
-      ],
+      "players": [],
       "rosterSource": "https://en.wikipedia.org/wiki/Konyaspor",
-      "checkedAt": "2026-12-07T05:30:44.320786+00:00"
+      "checkedAt": "2026-12-20T04:21:36.955260+00:00"
     },
     "turkey-super-lig:15": {
       "clubName": "Çaykur Rizespor",
@@ -7627,6 +7489,6 @@
       "checkedAt": "2026-12-14T06:05:38.211779+00:00"
     }
   },
-  "lastUpdated": "2026-12-13T05:38:03.095785+00:00",
-  "rosterAuditAt": "2026-12-14T06:05:38.211779+00:00"
+  "lastUpdated": "2026-12-20T04:22:05.884636+00:00",
+  "rosterAuditAt": "2026-12-20T04:22:05.884358+00:00"
 }

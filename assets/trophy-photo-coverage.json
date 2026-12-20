@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-13T05:41:03.877Z",
-  "catalogUpdatedAt": "2026-12-13T05:38:03.095785+00:00",
+  "checkedAt": "2026-12-20T04:22:07.014Z",
+  "catalogUpdatedAt": "2026-12-20T04:22:05.884636+00:00",
   "totalClubs": 150,
   "trophyClubs": 69,
-  "covered": 54,
-  "missingCount": 15,
+  "covered": 61,
+  "missingCount": 8,
   "missing": [
     {
       "id": "england-premier-league:8",
@@ -14,81 +14,39 @@
       "approvedCrops": 0
     },
     {
-      "id": "france-ligue-1:16",
-      "club": "Toulouse",
-      "league": "france-ligue-1",
-      "catalogued": 1,
-      "approvedCrops": 1
-    },
-    {
       "id": "germany-bundesliga:5",
       "club": "Borussia Monchengladbach",
       "league": "germany-bundesliga",
-      "catalogued": 1,
-      "approvedCrops": 1
-    },
-    {
-      "id": "germany-bundesliga:16",
-      "club": "Schalke 04",
-      "league": "germany-bundesliga",
-      "catalogued": 1,
-      "approvedCrops": 1
+      "catalogued": 0,
+      "approvedCrops": 0
     },
     {
       "id": "italy-serie-a:11",
       "club": "Lazio",
       "league": "italy-serie-a",
-      "catalogued": 1,
-      "approvedCrops": 1
-    },
-    {
-      "id": "italy-serie-a:14",
-      "club": "Napoli",
-      "league": "italy-serie-a",
-      "catalogued": 1,
-      "approvedCrops": 1
+      "catalogued": 0,
+      "approvedCrops": 0
     },
     {
       "id": "italy-serie-a:15",
       "club": "Parma",
       "league": "italy-serie-a",
-      "catalogued": 1,
-      "approvedCrops": 1
-    },
-    {
-      "id": "netherlands-eredivisie:3",
-      "club": "AZ Alkmaar",
-      "league": "netherlands-eredivisie",
-      "catalogued": 1,
-      "approvedCrops": 1
+      "catalogued": 0,
+      "approvedCrops": 0
     },
     {
       "id": "netherlands-eredivisie:5",
       "club": "Feyenoord Rotterdam",
       "league": "netherlands-eredivisie",
-      "catalogued": 1,
-      "approvedCrops": 1
-    },
-    {
-      "id": "netherlands-eredivisie:9",
-      "club": "FC Utrecht",
-      "league": "netherlands-eredivisie",
-      "catalogued": 1,
-      "approvedCrops": 1
-    },
-    {
-      "id": "netherlands-eredivisie:13",
-      "club": "PEC Zwolle",
-      "league": "netherlands-eredivisie",
-      "catalogued": 1,
-      "approvedCrops": 1
+      "catalogued": 0,
+      "approvedCrops": 0
     },
     {
       "id": "portugal-liga-portugal:7",
       "club": "Estrela",
       "league": "portugal-liga-portugal",
-      "catalogued": 1,
-      "approvedCrops": 1
+      "catalogued": 0,
+      "approvedCrops": 0
     },
     {
       "id": "portugal-liga-portugal:12",
@@ -98,18 +56,11 @@
       "approvedCrops": 0
     },
     {
-      "id": "spain-la-liga:3",
-      "club": "Athletic Club",
-      "league": "spain-la-liga",
-      "catalogued": 1,
-      "approvedCrops": 1
-    },
-    {
       "id": "turkey-super-lig:14",
       "club": "Konyaspor",
       "league": "turkey-super-lig",
-      "catalogued": 1,
-      "approvedCrops": 1
+      "catalogued": 0,
+      "approvedCrops": 0
     }
   ],
   "verified": [
@@ -282,6 +233,14 @@
       ]
     },
     {
+      "id": "france-ligue-1:16",
+      "club": "Toulouse",
+      "league": "france-ligue-1",
+      "players": [
+        "Abdelhamid Bouchouk"
+      ]
+    },
+    {
       "id": "france-ligue-1:17",
       "club": "Lens",
       "league": "france-ligue-1",
@@ -340,6 +299,14 @@
       ]
     },
     {
+      "id": "germany-bundesliga:16",
+      "club": "Schalke 04",
+      "league": "germany-bundesliga",
+      "players": [
+        "Fabian Giefer"
+      ]
+    },
+    {
       "id": "germany-bundesliga:18",
       "club": "Werder Bremen",
       "league": "germany-bundesliga",
@@ -391,6 +358,14 @@
       ]
     },
     {
+      "id": "italy-serie-a:14",
+      "club": "Napoli",
+      "league": "italy-serie-a",
+      "players": [
+        "Matteo Politano"
+      ]
+    },
+    {
       "id": "italy-serie-a:18",
       "club": "Torino",
       "league": "italy-serie-a",
@@ -398,6 +373,14 @@
         "Emirhan İlkhan",
         "Nikola Vlašić",
         "Ardian Ismajli"
+      ]
+    },
+    {
+      "id": "netherlands-eredivisie:3",
+      "club": "AZ Alkmaar",
+      "league": "netherlands-eredivisie",
+      "players": [
+        "Gino Coutinho"
       ]
     },
     {
@@ -418,6 +401,14 @@
       ]
     },
     {
+      "id": "netherlands-eredivisie:9",
+      "club": "FC Utrecht",
+      "league": "netherlands-eredivisie",
+      "players": [
+        "Giovanni Troupée"
+      ]
+    },
+    {
       "id": "netherlands-eredivisie:10",
       "club": "FC Groningen",
       "league": "netherlands-eredivisie",
@@ -431,6 +422,14 @@
       "league": "netherlands-eredivisie",
       "players": [
         "Simon Thern"
+      ]
+    },
+    {
+      "id": "netherlands-eredivisie:13",
+      "club": "PEC Zwolle",
+      "league": "netherlands-eredivisie",
+      "players": [
+        "Lars Veldwijk"
       ]
     },
     {
@@ -472,6 +471,14 @@
       "players": [
         "Miguel Loureiro",
         "Diego Villares Yáñez"
+      ]
+    },
+    {
+      "id": "spain-la-liga:3",
+      "club": "Athletic Club",
+      "league": "spain-la-liga",
+      "players": [
+        "Marta Unzué"
       ]
     },
     {
