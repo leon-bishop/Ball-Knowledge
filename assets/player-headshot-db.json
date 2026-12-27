@@ -571,7 +571,7 @@
       "clubWikidataQid": "Q5794",
       "players": [],
       "rosterSource": "https://en.wikipedia.org/wiki/Everton_F.C.",
-      "checkedAt": "2026-12-20T04:08:34.270395+00:00"
+      "checkedAt": "2026-12-27T10:37:08.068290+00:00"
     },
     "england-premier-league:9": {
       "clubName": "Fulham",
@@ -2488,7 +2488,7 @@
       "clubWikidataQid": "Q101959",
       "players": [],
       "rosterSource": "https://en.wikipedia.org/wiki/Borussia_M%C3%B6nchengladbach",
-      "checkedAt": "2026-12-20T04:10:36.810811+00:00"
+      "checkedAt": "2026-12-27T10:38:06.704066+00:00"
     },
     "germany-bundesliga:6": {
       "clubName": "Eintracht Frankfurt",
@@ -3955,7 +3955,7 @@
       "clubWikidataQid": "Q2609",
       "players": [],
       "rosterSource": "https://en.wikipedia.org/wiki/SS_Lazio",
-      "checkedAt": "2026-12-20T04:13:59.326207+00:00"
+      "checkedAt": "2026-12-27T10:39:31.632337+00:00"
     },
     "italy-serie-a:12": {
       "clubName": "Lecce",
@@ -4074,7 +4074,7 @@
       "clubWikidataQid": "Q2693",
       "players": [],
       "rosterSource": "https://en.wikipedia.org/wiki/Parma_Calcio_1913",
-      "checkedAt": "2026-12-20T04:16:22.332288+00:00"
+      "checkedAt": "2026-12-27T10:40:59.479431+00:00"
     },
     "italy-serie-a:16": {
       "clubName": "AS Roma",
@@ -4548,7 +4548,7 @@
       "clubWikidataQid": "Q134241",
       "players": [],
       "rosterSource": "https://en.wikipedia.org/wiki/Feyenoord",
-      "checkedAt": "2026-12-20T04:18:19.596263+00:00"
+      "checkedAt": "2026-12-27T10:41:31.273591+00:00"
     },
     "netherlands-eredivisie:6": {
       "clubName": "Fortuna Sittard",
@@ -5231,7 +5231,7 @@
       "clubWikidataQid": "Q838134",
       "players": [],
       "rosterSource": "https://en.wikipedia.org/wiki/C.F._Estrela_da_Amadora",
-      "checkedAt": "2026-12-20T04:20:04.247772+00:00"
+      "checkedAt": "2026-12-27T10:42:30.592825+00:00"
     },
     "portugal-liga-portugal:8": {
       "clubName": "FC Famalicão",
@@ -5311,7 +5311,7 @@
       "clubWikidataQid": "Q223450",
       "players": [],
       "rosterSource": "https://en.wikipedia.org/wiki/Vit%C3%B3ria_S.C.",
-      "checkedAt": "2026-12-20T04:20:10.056867+00:00"
+      "checkedAt": "2026-12-27T10:42:35.270150+00:00"
     },
     "portugal-liga-portugal:13": {
       "clubName": "Moreirense",
@@ -7293,7 +7293,7 @@
       "clubWikidataQid": "Q513840",
       "players": [],
       "rosterSource": "https://en.wikipedia.org/wiki/Konyaspor",
-      "checkedAt": "2026-12-20T04:21:36.955260+00:00"
+      "checkedAt": "2026-12-27T10:42:46.214331+00:00"
     },
     "turkey-super-lig:15": {
       "clubName": "Çaykur Rizespor",
@@ -7489,6 +7489,6 @@
       "checkedAt": "2026-12-21T05:11:40.002115+00:00"
     }
   },
-  "lastUpdated": "2026-12-20T04:22:05.884636+00:00",
-  "rosterAuditAt": "2026-12-21T05:11:40.002115+00:00"
+  "lastUpdated": "2026-12-27T10:43:08.715390+00:00",
+  "rosterAuditAt": "2026-12-27T10:43:08.715239+00:00"
 }

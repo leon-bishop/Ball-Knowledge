@@ -85,7 +85,7 @@
     },
     "england-premier-league:8": {
       "clubName": "Everton",
-      "checkedAt": "2026-12-20T04:08:34.270395+00:00",
+      "checkedAt": "2026-12-27T10:37:08.068290+00:00",
       "rosterNames": 41,
       "photoCandidates": 10,
       "sources": [
@@ -478,8 +478,8 @@
     },
     "germany-bundesliga:5": {
       "clubName": "Borussia Monchengladbach",
-      "checkedAt": "2026-12-20T04:10:36.810811+00:00",
-      "rosterNames": 35,
+      "checkedAt": "2026-12-27T10:38:06.704066+00:00",
+      "rosterNames": 36,
       "photoCandidates": 18,
       "sources": [
         "https://en.wikipedia.org/wiki/Borussia_M%C3%B6nchengladbach",
@@ -762,7 +762,7 @@
     },
     "italy-serie-a:11": {
       "clubName": "Lazio",
-      "checkedAt": "2026-12-20T04:13:59.326207+00:00",
+      "checkedAt": "2026-12-27T10:39:31.632337+00:00",
       "rosterNames": 61,
       "photoCandidates": 16,
       "sources": [
@@ -814,7 +814,7 @@
     },
     "italy-serie-a:15": {
       "clubName": "Parma",
-      "checkedAt": "2026-12-20T04:16:22.332288+00:00",
+      "checkedAt": "2026-12-27T10:40:59.479431+00:00",
       "rosterNames": 28,
       "photoCandidates": 2,
       "sources": [
@@ -933,7 +933,7 @@
     },
     "netherlands-eredivisie:5": {
       "clubName": "Feyenoord Rotterdam",
-      "checkedAt": "2026-12-20T04:18:19.596263+00:00",
+      "checkedAt": "2026-12-27T10:41:31.273591+00:00",
       "rosterNames": 65,
       "photoCandidates": 8,
       "sources": [
@@ -1176,7 +1176,7 @@
     },
     "portugal-liga-portugal:7": {
       "clubName": "Estrela",
-      "checkedAt": "2026-12-20T04:20:04.247772+00:00",
+      "checkedAt": "2026-12-27T10:42:30.592825+00:00",
       "rosterNames": 30,
       "photoCandidates": 0,
       "sources": [
@@ -1232,7 +1232,7 @@
     },
     "portugal-liga-portugal:12": {
       "clubName": "Vitória Guimarães",
-      "checkedAt": "2026-12-20T04:20:10.056867+00:00",
+      "checkedAt": "2026-12-27T10:42:35.270150+00:00",
       "rosterNames": 28,
       "photoCandidates": 0,
       "sources": [
@@ -1708,7 +1708,7 @@
     },
     "turkey-super-lig:14": {
       "clubName": "Konyaspor",
-      "checkedAt": "2026-12-20T04:21:36.955260+00:00",
+      "checkedAt": "2026-12-27T10:42:46.214331+00:00",
       "rosterNames": 22,
       "photoCandidates": 2,
       "sources": [
@@ -1763,5 +1763,5 @@
       "status": "insufficient_licensed_face_crops"
     }
   },
-  "lastUpdated": "2026-12-20T04:22:05.884636+00:00"
+  "lastUpdated": "2026-12-27T10:43:08.715390+00:00"
 }
